@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: transactions
+  datasource:
+    url: jdbc:postgresql://localhost:5432/transactions
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create   # create | create-drop | validate | none | update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
